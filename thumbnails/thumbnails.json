@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-11-28T22:37:09.287Z",
-  "count": 270,
+  "generatedAt": "2026-11-28T22:51:01.493Z",
+  "count": 297,
   "thumbnails": [
     {
       "device": "iphone18promax",
@@ -1622,6 +1622,168 @@
       "orientation": "landscape",
       "preset": "bottom-right",
       "filename": "galaxys26ultra-landscape-bottom-right.png"
+    },
+    {
+      "device": "galaxyzfold8",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "galaxyzfold8-portrait-top-left.png"
+    },
+    {
+      "device": "galaxyzfold8",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "galaxyzfold8-portrait-top-center.png"
+    },
+    {
+      "device": "galaxyzfold8",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "galaxyzfold8-portrait-top-right.png"
+    },
+    {
+      "device": "galaxyzfold8",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "galaxyzfold8-portrait-left.png"
+    },
+    {
+      "device": "galaxyzfold8",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "galaxyzfold8-portrait-center.png"
+    },
+    {
+      "device": "galaxyzfold8",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "galaxyzfold8-portrait-right.png"
+    },
+    {
+      "device": "galaxyzfold8",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "galaxyzfold8-portrait-bottom-left.png"
+    },
+    {
+      "device": "galaxyzfold8",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "galaxyzfold8-portrait-bottom-center.png"
+    },
+    {
+      "device": "galaxyzfold8",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "galaxyzfold8-portrait-bottom-right.png"
+    },
+    {
+      "device": "galaxyzfold7",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "galaxyzfold7-portrait-top-left.png"
+    },
+    {
+      "device": "galaxyzfold7",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "galaxyzfold7-portrait-top-center.png"
+    },
+    {
+      "device": "galaxyzfold7",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "galaxyzfold7-portrait-top-right.png"
+    },
+    {
+      "device": "galaxyzfold7",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "galaxyzfold7-portrait-left.png"
+    },
+    {
+      "device": "galaxyzfold7",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "galaxyzfold7-portrait-center.png"
+    },
+    {
+      "device": "galaxyzfold7",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "galaxyzfold7-portrait-right.png"
+    },
+    {
+      "device": "galaxyzfold7",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "galaxyzfold7-portrait-bottom-left.png"
+    },
+    {
+      "device": "galaxyzfold7",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "galaxyzfold7-portrait-bottom-center.png"
+    },
+    {
+      "device": "galaxyzfold7",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "galaxyzfold7-portrait-bottom-right.png"
+    },
+    {
+      "device": "galaxyzflip7",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "galaxyzflip7-portrait-top-left.png"
+    },
+    {
+      "device": "galaxyzflip7",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "galaxyzflip7-portrait-top-center.png"
+    },
+    {
+      "device": "galaxyzflip7",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "galaxyzflip7-portrait-top-right.png"
+    },
+    {
+      "device": "galaxyzflip7",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "galaxyzflip7-portrait-left.png"
+    },
+    {
+      "device": "galaxyzflip7",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "galaxyzflip7-portrait-center.png"
+    },
+    {
+      "device": "galaxyzflip7",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "galaxyzflip7-portrait-right.png"
+    },
+    {
+      "device": "galaxyzflip7",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "galaxyzflip7-portrait-bottom-left.png"
+    },
+    {
+      "device": "galaxyzflip7",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "galaxyzflip7-portrait-bottom-center.png"
+    },
+    {
+      "device": "galaxyzflip7",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "galaxyzflip7-portrait-bottom-right.png"
     }
   ]
 }
