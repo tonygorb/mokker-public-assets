@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-11-28T18:16:41.080Z",
-  "count": 198,
+  "generatedAt": "2026-11-28T22:03:48.857Z",
+  "count": 234,
   "thumbnails": [
     {
       "device": "iphone18promax",
@@ -1190,6 +1190,222 @@
       "orientation": "landscape",
       "preset": "bottom-right",
       "filename": "iphone17promax-landscape-bottom-right.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "iphoneair-portrait-top-left.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "iphoneair-portrait-top-center.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "iphoneair-portrait-top-right.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "iphoneair-portrait-left.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "iphoneair-portrait-center.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "iphoneair-portrait-right.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "iphoneair-portrait-bottom-left.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "iphoneair-portrait-bottom-center.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "iphoneair-portrait-bottom-right.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "landscape",
+      "preset": "top-left",
+      "filename": "iphoneair-landscape-top-left.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "landscape",
+      "preset": "top-center",
+      "filename": "iphoneair-landscape-top-center.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "landscape",
+      "preset": "top-right",
+      "filename": "iphoneair-landscape-top-right.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "landscape",
+      "preset": "left",
+      "filename": "iphoneair-landscape-left.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "landscape",
+      "preset": "center",
+      "filename": "iphoneair-landscape-center.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "landscape",
+      "preset": "right",
+      "filename": "iphoneair-landscape-right.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "landscape",
+      "preset": "bottom-left",
+      "filename": "iphoneair-landscape-bottom-left.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "landscape",
+      "preset": "bottom-center",
+      "filename": "iphoneair-landscape-bottom-center.png"
+    },
+    {
+      "device": "iphoneair",
+      "orientation": "landscape",
+      "preset": "bottom-right",
+      "filename": "iphoneair-landscape-bottom-right.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "iphone17-portrait-top-left.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "iphone17-portrait-top-center.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "iphone17-portrait-top-right.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "iphone17-portrait-left.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "iphone17-portrait-center.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "iphone17-portrait-right.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "iphone17-portrait-bottom-left.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "iphone17-portrait-bottom-center.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "iphone17-portrait-bottom-right.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "landscape",
+      "preset": "top-left",
+      "filename": "iphone17-landscape-top-left.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "landscape",
+      "preset": "top-center",
+      "filename": "iphone17-landscape-top-center.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "landscape",
+      "preset": "top-right",
+      "filename": "iphone17-landscape-top-right.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "landscape",
+      "preset": "left",
+      "filename": "iphone17-landscape-left.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "landscape",
+      "preset": "center",
+      "filename": "iphone17-landscape-center.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "landscape",
+      "preset": "right",
+      "filename": "iphone17-landscape-right.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "landscape",
+      "preset": "bottom-left",
+      "filename": "iphone17-landscape-bottom-left.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "landscape",
+      "preset": "bottom-center",
+      "filename": "iphone17-landscape-bottom-center.png"
+    },
+    {
+      "device": "iphone17",
+      "orientation": "landscape",
+      "preset": "bottom-right",
+      "filename": "iphone17-landscape-bottom-right.png"
     }
   ]
 }
