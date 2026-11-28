@@ -1,0 +1,1195 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-11-28T18:16:41.080Z",
+  "count": 198,
+  "thumbnails": [
+    {
+      "device": "iphone18promax",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "iphone18promax-portrait-top-left.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "iphone18promax-portrait-top-center.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "iphone18promax-portrait-top-right.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "iphone18promax-portrait-left.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "iphone18promax-portrait-center.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "iphone18promax-portrait-right.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "iphone18promax-portrait-bottom-left.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "iphone18promax-portrait-bottom-center.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "iphone18promax-portrait-bottom-right.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "landscape",
+      "preset": "top-left",
+      "filename": "iphone18promax-landscape-top-left.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "landscape",
+      "preset": "top-center",
+      "filename": "iphone18promax-landscape-top-center.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "landscape",
+      "preset": "top-right",
+      "filename": "iphone18promax-landscape-top-right.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "landscape",
+      "preset": "left",
+      "filename": "iphone18promax-landscape-left.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "landscape",
+      "preset": "center",
+      "filename": "iphone18promax-landscape-center.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "landscape",
+      "preset": "right",
+      "filename": "iphone18promax-landscape-right.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "landscape",
+      "preset": "bottom-left",
+      "filename": "iphone18promax-landscape-bottom-left.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "landscape",
+      "preset": "bottom-center",
+      "filename": "iphone18promax-landscape-bottom-center.png"
+    },
+    {
+      "device": "iphone18promax",
+      "orientation": "landscape",
+      "preset": "bottom-right",
+      "filename": "iphone18promax-landscape-bottom-right.png"
+    },
+    {
+      "device": "watchultra",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "watchultra-portrait-top-left.png"
+    },
+    {
+      "device": "watchultra",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "watchultra-portrait-top-center.png"
+    },
+    {
+      "device": "watchultra",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "watchultra-portrait-top-right.png"
+    },
+    {
+      "device": "watchultra",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "watchultra-portrait-left.png"
+    },
+    {
+      "device": "watchultra",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "watchultra-portrait-center.png"
+    },
+    {
+      "device": "watchultra",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "watchultra-portrait-right.png"
+    },
+    {
+      "device": "watchultra",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "watchultra-portrait-bottom-left.png"
+    },
+    {
+      "device": "watchultra",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "watchultra-portrait-bottom-center.png"
+    },
+    {
+      "device": "watchultra",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "watchultra-portrait-bottom-right.png"
+    },
+    {
+      "device": "watchseries12",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "watchseries12-portrait-top-left.png"
+    },
+    {
+      "device": "watchseries12",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "watchseries12-portrait-top-center.png"
+    },
+    {
+      "device": "watchseries12",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "watchseries12-portrait-top-right.png"
+    },
+    {
+      "device": "watchseries12",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "watchseries12-portrait-left.png"
+    },
+    {
+      "device": "watchseries12",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "watchseries12-portrait-center.png"
+    },
+    {
+      "device": "watchseries12",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "watchseries12-portrait-right.png"
+    },
+    {
+      "device": "watchseries12",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "watchseries12-portrait-bottom-left.png"
+    },
+    {
+      "device": "watchseries12",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "watchseries12-portrait-bottom-center.png"
+    },
+    {
+      "device": "watchseries12",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "watchseries12-portrait-bottom-right.png"
+    },
+    {
+      "device": "watchultra4",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "watchultra4-portrait-top-left.png"
+    },
+    {
+      "device": "watchultra4",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "watchultra4-portrait-top-center.png"
+    },
+    {
+      "device": "watchultra4",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "watchultra4-portrait-top-right.png"
+    },
+    {
+      "device": "watchultra4",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "watchultra4-portrait-left.png"
+    },
+    {
+      "device": "watchultra4",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "watchultra4-portrait-center.png"
+    },
+    {
+      "device": "watchultra4",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "watchultra4-portrait-right.png"
+    },
+    {
+      "device": "watchultra4",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "watchultra4-portrait-bottom-left.png"
+    },
+    {
+      "device": "watchultra4",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "watchultra4-portrait-bottom-center.png"
+    },
+    {
+      "device": "watchultra4",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "watchultra4-portrait-bottom-right.png"
+    },
+    {
+      "device": "prodisplayxdr",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "prodisplayxdr-portrait-top-left.png"
+    },
+    {
+      "device": "prodisplayxdr",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "prodisplayxdr-portrait-top-center.png"
+    },
+    {
+      "device": "prodisplayxdr",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "prodisplayxdr-portrait-top-right.png"
+    },
+    {
+      "device": "prodisplayxdr",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "prodisplayxdr-portrait-left.png"
+    },
+    {
+      "device": "prodisplayxdr",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "prodisplayxdr-portrait-center.png"
+    },
+    {
+      "device": "prodisplayxdr",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "prodisplayxdr-portrait-right.png"
+    },
+    {
+      "device": "prodisplayxdr",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "prodisplayxdr-portrait-bottom-left.png"
+    },
+    {
+      "device": "prodisplayxdr",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "prodisplayxdr-portrait-bottom-center.png"
+    },
+    {
+      "device": "prodisplayxdr",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "prodisplayxdr-portrait-bottom-right.png"
+    },
+    {
+      "device": "macbook2025",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "macbook2025-portrait-top-left.png"
+    },
+    {
+      "device": "macbook2025",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "macbook2025-portrait-top-center.png"
+    },
+    {
+      "device": "macbook2025",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "macbook2025-portrait-top-right.png"
+    },
+    {
+      "device": "macbook2025",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "macbook2025-portrait-left.png"
+    },
+    {
+      "device": "macbook2025",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "macbook2025-portrait-center.png"
+    },
+    {
+      "device": "macbook2025",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "macbook2025-portrait-right.png"
+    },
+    {
+      "device": "macbook2025",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "macbook2025-portrait-bottom-left.png"
+    },
+    {
+      "device": "macbook2025",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "macbook2025-portrait-bottom-center.png"
+    },
+    {
+      "device": "macbook2025",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "macbook2025-portrait-bottom-right.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "galaxys26-portrait-top-left.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "galaxys26-portrait-top-center.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "galaxys26-portrait-top-right.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "galaxys26-portrait-left.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "galaxys26-portrait-center.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "galaxys26-portrait-right.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "galaxys26-portrait-bottom-left.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "galaxys26-portrait-bottom-center.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "galaxys26-portrait-bottom-right.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "top-left",
+      "filename": "galaxys26-landscape-top-left.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "top-center",
+      "filename": "galaxys26-landscape-top-center.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "top-right",
+      "filename": "galaxys26-landscape-top-right.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "left",
+      "filename": "galaxys26-landscape-left.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "center",
+      "filename": "galaxys26-landscape-center.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "right",
+      "filename": "galaxys26-landscape-right.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "bottom-left",
+      "filename": "galaxys26-landscape-bottom-left.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "bottom-center",
+      "filename": "galaxys26-landscape-bottom-center.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "bottom-right",
+      "filename": "galaxys26-landscape-bottom-right.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "ipad2025-portrait-top-left.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "ipad2025-portrait-top-center.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "ipad2025-portrait-top-right.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "ipad2025-portrait-left.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "ipad2025-portrait-center.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "ipad2025-portrait-right.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "ipad2025-portrait-bottom-left.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "ipad2025-portrait-bottom-center.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "ipad2025-portrait-bottom-right.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "landscape",
+      "preset": "top-left",
+      "filename": "ipad2025-landscape-top-left.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "landscape",
+      "preset": "top-center",
+      "filename": "ipad2025-landscape-top-center.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "landscape",
+      "preset": "top-right",
+      "filename": "ipad2025-landscape-top-right.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "landscape",
+      "preset": "left",
+      "filename": "ipad2025-landscape-left.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "landscape",
+      "preset": "center",
+      "filename": "ipad2025-landscape-center.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "landscape",
+      "preset": "right",
+      "filename": "ipad2025-landscape-right.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "landscape",
+      "preset": "bottom-left",
+      "filename": "ipad2025-landscape-bottom-left.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "landscape",
+      "preset": "bottom-center",
+      "filename": "ipad2025-landscape-bottom-center.png"
+    },
+    {
+      "device": "ipad2025",
+      "orientation": "landscape",
+      "preset": "bottom-right",
+      "filename": "ipad2025-landscape-bottom-right.png"
+    },
+    {
+      "device": "browser",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "browser-portrait-top-left.png"
+    },
+    {
+      "device": "browser",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "browser-portrait-top-center.png"
+    },
+    {
+      "device": "browser",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "browser-portrait-top-right.png"
+    },
+    {
+      "device": "browser",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "browser-portrait-left.png"
+    },
+    {
+      "device": "browser",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "browser-portrait-center.png"
+    },
+    {
+      "device": "browser",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "browser-portrait-right.png"
+    },
+    {
+      "device": "browser",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "browser-portrait-bottom-left.png"
+    },
+    {
+      "device": "browser",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "browser-portrait-bottom-center.png"
+    },
+    {
+      "device": "browser",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "browser-portrait-bottom-right.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "frame3d-portrait-top-left.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "frame3d-portrait-top-center.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "frame3d-portrait-top-right.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "frame3d-portrait-left.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "frame3d-portrait-center.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "frame3d-portrait-right.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "frame3d-portrait-bottom-left.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "frame3d-portrait-bottom-center.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "frame3d-portrait-bottom-right.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "landscape",
+      "preset": "top-left",
+      "filename": "frame3d-landscape-top-left.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "landscape",
+      "preset": "top-center",
+      "filename": "frame3d-landscape-top-center.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "landscape",
+      "preset": "top-right",
+      "filename": "frame3d-landscape-top-right.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "landscape",
+      "preset": "left",
+      "filename": "frame3d-landscape-left.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "landscape",
+      "preset": "center",
+      "filename": "frame3d-landscape-center.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "landscape",
+      "preset": "right",
+      "filename": "frame3d-landscape-right.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "landscape",
+      "preset": "bottom-left",
+      "filename": "frame3d-landscape-bottom-left.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "landscape",
+      "preset": "bottom-center",
+      "filename": "frame3d-landscape-bottom-center.png"
+    },
+    {
+      "device": "frame3d",
+      "orientation": "landscape",
+      "preset": "bottom-right",
+      "filename": "frame3d-landscape-bottom-right.png"
+    },
+    {
+      "device": "watchultra2",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "watchultra2-portrait-top-left.png"
+    },
+    {
+      "device": "watchultra2",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "watchultra2-portrait-top-center.png"
+    },
+    {
+      "device": "watchultra2",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "watchultra2-portrait-top-right.png"
+    },
+    {
+      "device": "watchultra2",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "watchultra2-portrait-left.png"
+    },
+    {
+      "device": "watchultra2",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "watchultra2-portrait-center.png"
+    },
+    {
+      "device": "watchultra2",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "watchultra2-portrait-right.png"
+    },
+    {
+      "device": "watchultra2",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "watchultra2-portrait-bottom-left.png"
+    },
+    {
+      "device": "watchultra2",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "watchultra2-portrait-bottom-center.png"
+    },
+    {
+      "device": "watchultra2",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "watchultra2-portrait-bottom-right.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "iphone18pro-portrait-top-left.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "iphone18pro-portrait-top-center.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "iphone18pro-portrait-top-right.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "iphone18pro-portrait-left.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "iphone18pro-portrait-center.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "iphone18pro-portrait-right.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "iphone18pro-portrait-bottom-left.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "iphone18pro-portrait-bottom-center.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "iphone18pro-portrait-bottom-right.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "landscape",
+      "preset": "top-left",
+      "filename": "iphone18pro-landscape-top-left.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "landscape",
+      "preset": "top-center",
+      "filename": "iphone18pro-landscape-top-center.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "landscape",
+      "preset": "top-right",
+      "filename": "iphone18pro-landscape-top-right.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "landscape",
+      "preset": "left",
+      "filename": "iphone18pro-landscape-left.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "landscape",
+      "preset": "center",
+      "filename": "iphone18pro-landscape-center.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "landscape",
+      "preset": "right",
+      "filename": "iphone18pro-landscape-right.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "landscape",
+      "preset": "bottom-left",
+      "filename": "iphone18pro-landscape-bottom-left.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "landscape",
+      "preset": "bottom-center",
+      "filename": "iphone18pro-landscape-bottom-center.png"
+    },
+    {
+      "device": "iphone18pro",
+      "orientation": "landscape",
+      "preset": "bottom-right",
+      "filename": "iphone18pro-landscape-bottom-right.png"
+    },
+    {
+      "device": "iphoneduo",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "iphoneduo-portrait-top-left.png"
+    },
+    {
+      "device": "iphoneduo",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "iphoneduo-portrait-top-center.png"
+    },
+    {
+      "device": "iphoneduo",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "iphoneduo-portrait-top-right.png"
+    },
+    {
+      "device": "iphoneduo",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "iphoneduo-portrait-left.png"
+    },
+    {
+      "device": "iphoneduo",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "iphoneduo-portrait-center.png"
+    },
+    {
+      "device": "iphoneduo",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "iphoneduo-portrait-right.png"
+    },
+    {
+      "device": "iphoneduo",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "iphoneduo-portrait-bottom-left.png"
+    },
+    {
+      "device": "iphoneduo",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "iphoneduo-portrait-bottom-center.png"
+    },
+    {
+      "device": "iphoneduo",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "iphoneduo-portrait-bottom-right.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "iphone17pro-portrait-top-left.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "iphone17pro-portrait-top-center.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "iphone17pro-portrait-top-right.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "iphone17pro-portrait-left.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "iphone17pro-portrait-center.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "iphone17pro-portrait-right.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "iphone17pro-portrait-bottom-left.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "iphone17pro-portrait-bottom-center.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "iphone17pro-portrait-bottom-right.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "landscape",
+      "preset": "top-left",
+      "filename": "iphone17pro-landscape-top-left.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "landscape",
+      "preset": "top-center",
+      "filename": "iphone17pro-landscape-top-center.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "landscape",
+      "preset": "top-right",
+      "filename": "iphone17pro-landscape-top-right.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "landscape",
+      "preset": "left",
+      "filename": "iphone17pro-landscape-left.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "landscape",
+      "preset": "center",
+      "filename": "iphone17pro-landscape-center.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "landscape",
+      "preset": "right",
+      "filename": "iphone17pro-landscape-right.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "landscape",
+      "preset": "bottom-left",
+      "filename": "iphone17pro-landscape-bottom-left.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "landscape",
+      "preset": "bottom-center",
+      "filename": "iphone17pro-landscape-bottom-center.png"
+    },
+    {
+      "device": "iphone17pro",
+      "orientation": "landscape",
+      "preset": "bottom-right",
+      "filename": "iphone17pro-landscape-bottom-right.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "iphone17promax-portrait-top-left.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "iphone17promax-portrait-top-center.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "iphone17promax-portrait-top-right.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "iphone17promax-portrait-left.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "iphone17promax-portrait-center.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "iphone17promax-portrait-right.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "iphone17promax-portrait-bottom-left.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "iphone17promax-portrait-bottom-center.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "iphone17promax-portrait-bottom-right.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "landscape",
+      "preset": "top-left",
+      "filename": "iphone17promax-landscape-top-left.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "landscape",
+      "preset": "top-center",
+      "filename": "iphone17promax-landscape-top-center.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "landscape",
+      "preset": "top-right",
+      "filename": "iphone17promax-landscape-top-right.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "landscape",
+      "preset": "left",
+      "filename": "iphone17promax-landscape-left.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "landscape",
+      "preset": "center",
+      "filename": "iphone17promax-landscape-center.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "landscape",
+      "preset": "right",
+      "filename": "iphone17promax-landscape-right.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "landscape",
+      "preset": "bottom-left",
+      "filename": "iphone17promax-landscape-bottom-left.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "landscape",
+      "preset": "bottom-center",
+      "filename": "iphone17promax-landscape-bottom-center.png"
+    },
+    {
+      "device": "iphone17promax",
+      "orientation": "landscape",
+      "preset": "bottom-right",
+      "filename": "iphone17promax-landscape-bottom-right.png"
+    }
+  ]
+}

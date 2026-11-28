@@ -6,6 +6,8 @@
 |---|---|---|---|
 | `models/iphone-18-pro.glb` | Apple iPhone 18 Pro (2026) | UnknownOrigin, Sketchfab | Used with the author's permission |
 | `models/iphone-18-pro-max.glb` | Apple iPhone 18 Pro Max (2026) | UnknownOrigin, Sketchfab | Used with the author's permission |
+| `models/iphone-17-pro.glb` | Apple iPhone 17 Pro, Cosmic Orange (2025) | UnknownOrigin, Sketchfab | Used with the author's permission |
+| `models/iphone-17-pro-max.glb` | Apple iPhone 17 Pro Max, Cosmic Orange (2025) | UnknownOrigin, Sketchfab | Used with the author's permission |
 | `models/iphone-duo.glb` | Apple iPhone Duo Fold, Star White (2026, animated) | UnknownOrigin, Sketchfab | Used with the author's permission |
 | `models/watch-ultra-2.glb` | Apple Watch Ultra 2 (https://sketchfab.com/3d-models/apple-watch-ultra-2-f33263c457664b43909200c5ed5e6fa2) | Polyman_3D, Sketchfab | CC BY 4.0 |
 | `models/pro-display-xdr.glb` | Apple Pro Display XDR (https://sketchfab.com/3d-models/7e92cfb7c84d41f886c7748be6c567da) | Polyman_3D, Sketchfab | CC BY 4.0 |
