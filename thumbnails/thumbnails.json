@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-11-28T22:14:50.523Z",
-  "count": 252,
+  "generatedAt": "2026-11-28T22:37:09.287Z",
+  "count": 270,
   "thumbnails": [
     {
       "device": "iphone18promax",
@@ -380,114 +380,6 @@
       "orientation": "portrait",
       "preset": "bottom-right",
       "filename": "macbook2025-portrait-bottom-right.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "portrait",
-      "preset": "top-left",
-      "filename": "galaxys26-portrait-top-left.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "portrait",
-      "preset": "top-center",
-      "filename": "galaxys26-portrait-top-center.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "portrait",
-      "preset": "top-right",
-      "filename": "galaxys26-portrait-top-right.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "portrait",
-      "preset": "left",
-      "filename": "galaxys26-portrait-left.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "portrait",
-      "preset": "center",
-      "filename": "galaxys26-portrait-center.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "portrait",
-      "preset": "right",
-      "filename": "galaxys26-portrait-right.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "portrait",
-      "preset": "bottom-left",
-      "filename": "galaxys26-portrait-bottom-left.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "portrait",
-      "preset": "bottom-center",
-      "filename": "galaxys26-portrait-bottom-center.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "portrait",
-      "preset": "bottom-right",
-      "filename": "galaxys26-portrait-bottom-right.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "landscape",
-      "preset": "top-left",
-      "filename": "galaxys26-landscape-top-left.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "landscape",
-      "preset": "top-center",
-      "filename": "galaxys26-landscape-top-center.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "landscape",
-      "preset": "top-right",
-      "filename": "galaxys26-landscape-top-right.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "landscape",
-      "preset": "left",
-      "filename": "galaxys26-landscape-left.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "landscape",
-      "preset": "center",
-      "filename": "galaxys26-landscape-center.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "landscape",
-      "preset": "right",
-      "filename": "galaxys26-landscape-right.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "landscape",
-      "preset": "bottom-left",
-      "filename": "galaxys26-landscape-bottom-left.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "landscape",
-      "preset": "bottom-center",
-      "filename": "galaxys26-landscape-bottom-center.png"
-    },
-    {
-      "device": "galaxys26",
-      "orientation": "landscape",
-      "preset": "bottom-right",
-      "filename": "galaxys26-landscape-bottom-right.png"
     },
     {
       "device": "ipad2025",
@@ -1514,6 +1406,222 @@
       "orientation": "landscape",
       "preset": "bottom-right",
       "filename": "vivox300pro-landscape-bottom-right.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "galaxys26-portrait-top-left.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "galaxys26-portrait-top-center.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "galaxys26-portrait-top-right.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "galaxys26-portrait-left.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "galaxys26-portrait-center.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "galaxys26-portrait-right.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "galaxys26-portrait-bottom-left.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "galaxys26-portrait-bottom-center.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "galaxys26-portrait-bottom-right.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "top-left",
+      "filename": "galaxys26-landscape-top-left.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "top-center",
+      "filename": "galaxys26-landscape-top-center.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "top-right",
+      "filename": "galaxys26-landscape-top-right.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "left",
+      "filename": "galaxys26-landscape-left.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "center",
+      "filename": "galaxys26-landscape-center.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "right",
+      "filename": "galaxys26-landscape-right.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "bottom-left",
+      "filename": "galaxys26-landscape-bottom-left.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "bottom-center",
+      "filename": "galaxys26-landscape-bottom-center.png"
+    },
+    {
+      "device": "galaxys26",
+      "orientation": "landscape",
+      "preset": "bottom-right",
+      "filename": "galaxys26-landscape-bottom-right.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "galaxys26ultra-portrait-top-left.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "galaxys26ultra-portrait-top-center.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "galaxys26ultra-portrait-top-right.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "galaxys26ultra-portrait-left.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "galaxys26ultra-portrait-center.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "galaxys26ultra-portrait-right.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "galaxys26ultra-portrait-bottom-left.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "galaxys26ultra-portrait-bottom-center.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "galaxys26ultra-portrait-bottom-right.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "landscape",
+      "preset": "top-left",
+      "filename": "galaxys26ultra-landscape-top-left.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "landscape",
+      "preset": "top-center",
+      "filename": "galaxys26ultra-landscape-top-center.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "landscape",
+      "preset": "top-right",
+      "filename": "galaxys26ultra-landscape-top-right.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "landscape",
+      "preset": "left",
+      "filename": "galaxys26ultra-landscape-left.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "landscape",
+      "preset": "center",
+      "filename": "galaxys26ultra-landscape-center.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "landscape",
+      "preset": "right",
+      "filename": "galaxys26ultra-landscape-right.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "landscape",
+      "preset": "bottom-left",
+      "filename": "galaxys26ultra-landscape-bottom-left.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "landscape",
+      "preset": "bottom-center",
+      "filename": "galaxys26ultra-landscape-bottom-center.png"
+    },
+    {
+      "device": "galaxys26ultra",
+      "orientation": "landscape",
+      "preset": "bottom-right",
+      "filename": "galaxys26ultra-landscape-bottom-right.png"
     }
   ]
 }

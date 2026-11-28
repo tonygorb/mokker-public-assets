@@ -14,8 +14,10 @@
 | `models/iphone-duo.glb` | Apple iPhone Duo Fold, Star White (2026, animated) | UnknownOrigin, Sketchfab | Used with the author's permission |
 | `models/watch-ultra-2.glb` | Apple Watch Ultra 2 (https://sketchfab.com/3d-models/apple-watch-ultra-2-f33263c457664b43909200c5ed5e6fa2) | Polyman_3D, Sketchfab | CC BY 4.0 |
 | `models/pro-display-xdr.glb` | Apple Pro Display XDR (https://sketchfab.com/3d-models/7e92cfb7c84d41f886c7748be6c567da) | Polyman_3D, Sketchfab | CC BY 4.0 |
+| `models/galaxy-s26.glb` | Samsung Galaxy S26, Cobalt Violet (https://sketchfab.com/3d-models/00f47b21ca6143fba6942fcf44e77f18) | zhe_kan, Sketchfab | CC BY-NC-SA 4.0, used with the author's permission; back copy removed, screen and camera glass removed (renders opaque), materials renamed for recolouring |
+| `models/galaxy-s26-ultra.glb` | Samsung Galaxy S26 Ultra, Sky Blue (https://sketchfab.com/3d-models/ee14d453cc8d4c12bf9e0b3279f2f7fb) | zhe_kan, Sketchfab | CC BY-NC-SA 4.0, used with the author's permission; back copy and S Pen removed, screen and camera glass removed (renders opaque), materials renamed for recolouring |
 
-Files are renamed, DRACO-compressed and their screen mesh renamed to `Display_Screen` for the Mokker plugin; geometry and materials are unchanged.
+Files are renamed, DRACO-compressed and their screen mesh renamed to `Display_Screen` for the Mokker plugin; geometry and materials are otherwise unchanged unless the row notes a change.
 
 ## Trademarks
 
