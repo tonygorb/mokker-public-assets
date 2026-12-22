@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "generatedAt": "2026-11-28T22:51:01.493Z",
-  "count": 297,
+  "count": 306,
   "thumbnails": [
     {
       "device": "iphone18promax",
@@ -326,6 +326,60 @@
       "orientation": "portrait",
       "preset": "bottom-right",
       "filename": "prodisplayxdr-portrait-bottom-right.png"
+    },
+    {
+      "device": "macbook2026",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "macbook2026-portrait-top-left.png"
+    },
+    {
+      "device": "macbook2026",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "macbook2026-portrait-top-center.png"
+    },
+    {
+      "device": "macbook2026",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "macbook2026-portrait-top-right.png"
+    },
+    {
+      "device": "macbook2026",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "macbook2026-portrait-left.png"
+    },
+    {
+      "device": "macbook2026",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "macbook2026-portrait-center.png"
+    },
+    {
+      "device": "macbook2026",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "macbook2026-portrait-right.png"
+    },
+    {
+      "device": "macbook2026",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "macbook2026-portrait-bottom-left.png"
+    },
+    {
+      "device": "macbook2026",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "macbook2026-portrait-bottom-center.png"
+    },
+    {
+      "device": "macbook2026",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "macbook2026-portrait-bottom-right.png"
     },
     {
       "device": "macbook2025",
