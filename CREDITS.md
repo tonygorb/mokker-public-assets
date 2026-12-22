@@ -19,6 +19,7 @@
 | `models/galaxy-z-fold8.glb` | Samsung Galaxy Z Fold8, Lavender (https://sketchfab.com/3d-models/dfbcbd3143e644608c758edaa0289db3) | zhe_kan, Sketchfab | CC BY-NC-SA 4.0, used with the author's permission; open and closed copies kept as the two poses, screen and camera glass removed (renders opaque), materials renamed for recolouring |
 | `models/galaxy-z-fold7.glb` | Samsung Galaxy Z Fold7, Grey (https://sketchfab.com/3d-models/3ed34c07bd254af4a43ed39017508f05) | zhe_kan, Sketchfab | CC BY-NC-SA 4.0, used with the author's permission; open and closed copies kept as the two poses, screen and camera glass removed (renders opaque), materials renamed for recolouring |
 | `models/galaxy-z-flip7.glb` | Samsung Galaxy Z Flip7, Coral (https://sketchfab.com/3d-models/9253a979bd8c473498013c00b3f28fca) | zhe_kan, Sketchfab | CC BY-NC-SA 4.0, used with the author's permission; open and closed copies kept as the two poses, screen and camera glass removed (renders opaque), materials renamed for recolouring |
+| `models/android-tablet.glb` | Unbranded 11-inch Android tablet | Made for Mokker | No third-party model or maker's design used |
 
 Files are renamed, DRACO-compressed and their screen mesh renamed to `Display_Screen` for the Mokker plugin; geometry and materials are otherwise unchanged unless the row notes a change.
 

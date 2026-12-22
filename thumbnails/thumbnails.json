@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "generatedAt": "2026-11-28T22:51:01.493Z",
-  "count": 306,
+  "count": 324,
   "thumbnails": [
     {
       "device": "iphone18promax",
@@ -542,6 +542,114 @@
       "orientation": "landscape",
       "preset": "bottom-right",
       "filename": "ipad2025-landscape-bottom-right.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "portrait",
+      "preset": "top-left",
+      "filename": "androidtablet-portrait-top-left.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "portrait",
+      "preset": "top-center",
+      "filename": "androidtablet-portrait-top-center.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "portrait",
+      "preset": "top-right",
+      "filename": "androidtablet-portrait-top-right.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "portrait",
+      "preset": "left",
+      "filename": "androidtablet-portrait-left.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "portrait",
+      "preset": "center",
+      "filename": "androidtablet-portrait-center.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "portrait",
+      "preset": "right",
+      "filename": "androidtablet-portrait-right.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "portrait",
+      "preset": "bottom-left",
+      "filename": "androidtablet-portrait-bottom-left.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "portrait",
+      "preset": "bottom-center",
+      "filename": "androidtablet-portrait-bottom-center.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "portrait",
+      "preset": "bottom-right",
+      "filename": "androidtablet-portrait-bottom-right.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "landscape",
+      "preset": "top-left",
+      "filename": "androidtablet-landscape-top-left.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "landscape",
+      "preset": "top-center",
+      "filename": "androidtablet-landscape-top-center.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "landscape",
+      "preset": "top-right",
+      "filename": "androidtablet-landscape-top-right.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "landscape",
+      "preset": "left",
+      "filename": "androidtablet-landscape-left.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "landscape",
+      "preset": "center",
+      "filename": "androidtablet-landscape-center.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "landscape",
+      "preset": "right",
+      "filename": "androidtablet-landscape-right.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "landscape",
+      "preset": "bottom-left",
+      "filename": "androidtablet-landscape-bottom-left.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "landscape",
+      "preset": "bottom-center",
+      "filename": "androidtablet-landscape-bottom-center.png"
+    },
+    {
+      "device": "androidtablet",
+      "orientation": "landscape",
+      "preset": "bottom-right",
+      "filename": "androidtablet-landscape-bottom-right.png"
     },
     {
       "device": "browser",
